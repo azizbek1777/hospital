@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aurelia International Medical Center — World-class healthcare, advanced medical technology, and compassionate specialists dedicated to your well-being.">
+    <meta name="keywords" content="Luxury Hospital, International Medical Center, Cardiology, Neurology, Surgery, Health Checkup, Book Doctor Appointment">
+    <meta name="author" content="Aurelia Medical Group">
+    <title>Aurelia International Medical Center | Your Health, Our Priority</title>
+
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- External Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Notification Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-bar-info">
+                <span><i class="fa-solid fa-truck-medical"></i> 24/7 Emergency Hotline: <strong>+1 (800) 555-0199</strong></span>
+                <span class="divider">|</span>
+                <span><i class="fa-solid fa-location-dot"></i> 750 Aurelia Medical Plaza, Geneva & New York</span>
+            </div>
+            <div class="top-bar-actions">
+                <a href="#contact" class="top-link">Patient Portal</a>
+                <a href="#appointment" class="top-link">Insurance Partners</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <!-- Hospital Logo -->
+            <a href="#home" class="logo" aria-label="Aurelia International Medical Center Home">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-staff-snake"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-title">AURELIA</span>
+                    <span class="logo-subtitle">MEDICAL CENTER</span>
+                </div>
+            </a>
+
+            <!-- Main Navigation -->
+            <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About Us</a></li>
+                    <li><a href="#departments" class="nav-link">Departments</a></li>
+                    <li><a href="#doctors" class="nav-link">Doctors</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#blog" class="nav-link">Blog</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="mobile-nav-extras">
+                    <a href="#appointment" class="btn btn-primary w-100">Book Appointment</a>
+                </div>
+            </nav>
+
+            <!-- Header Right Actions -->
+            <div class="header-actions">
+                <div class="language-selector">
+                    <i class="fa-solid fa-globe"></i>
+                    <select id="language-select" aria-label="Select Language">
+                        <option value="en" selected>EN</option>
+                        <option value="fr">FR</option>
+                        <option value="de">DE</option>
+                        <option value="es">ES</option>
+                    </select>
+                </div>
+
+                <a href="#appointment" class="btn btn-primary header-cta">
+                    <i class="fa-regular fa-calendar-check"></i> Appointment
+                </a>
+
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-bg">
+                <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1920&q=85" alt="Modern luxury hospital lobby and medical facility" loading="eager">
+                <div class="hero-overlay"></div>
+            </div>
+
+            <div class="container hero-container">
+                <div class="hero-content reveal">
+                    <div class="hero-badge">
+                        <span class="pulse-dot"></span> JCI Accredited International Healthcare
+                    </div>
+                    <h1 class="hero-title">Your Health, <span class="text-gradient">Our Priority</span></h1>
+                    <p class="hero-description">
+                        Experience world-renowned medical excellence combining compassionate human care, board-certified specialists, and next-generation diagnostic technology in a serene, patient-centered environment.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#appointment" class="btn btn-primary btn-lg">
+                            Book an Appointment <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#services" class="btn btn-glass btn-lg">
+                            Explore Our Services
+                        </a>
+                    </div>
+
+                    <!-- Trust Indicators -->
+                    <div class="trust-indicators">
+                        <div class="trust-item">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <span>ISO 9001 Certified</span>
+                        </div>
+                        <div class="trust-item">
+                            <i class="fa-solid fa-award"></i>
+                            <span>Top 10 Global Clinics</span>
+                        </div>
+                        <div class="trust-item">
+                            <i class="fa-solid fa-clock"></i>
+                            <span>24/7 Trauma & ICU</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Floating Glassmorphism Stats Card -->
+                <div class="hero-stats-card glass-panel reveal">
+                    <div class="hero-stat">
+                        <h3 class="counter" data-target="25" data-suffix="+">0</h3>
+                        <p>Years of Clinical Excellence</p>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="hero-stat">
+                        <h3 class="counter" data-target="150" data-suffix="+">0</h3>
+                        <p>International Specialists</p>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="hero-stat">
+                        <h3 class="counter" data-target="99" data-suffix="%">0</h3>
+                        <p>Patient Satisfaction Rate</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Hospital Section -->
+        <section class="about section-padding" id="about">
+            <div class="container about-grid">
+                <div class="about-media reveal">
+                    <div class="about-img-main">
+                        <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=900&q=85" alt="Aurelia Medical Center Architectural Building" loading="lazy">
+                    </div>
+                    <div class="about-img-secondary">
+                        <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=600&q=85" alt="Doctors collaborating in modern medical suite" loading="lazy">
+                    </div>
+                    <div class="experience-badge glass-panel">
+                        <div class="badge-number">25+</div>
+                        <div class="badge-text">Years of Trusted<br>Medical Heritage</div>
+                    </div>
+                </div>
+
+                <div class="about-content reveal">
+                    <span class="section-subtitle">About Aurelia Medical Center</span>
+                    <h2 class="section-title">Redefining Luxury Healthcare with Precision & Empathy</h2>
+                    <p class="section-lead">
+                        Founded in 2001, Aurelia International Medical Center stands as a beacon of clinical innovation, architectural serenity, and multidisciplinary healing.
+                    </p>
+                    <p class="about-text">
+                        Our state-of-the-art campus houses 20+ specialized departments, private recovery suites, robotic surgical theaters, and an integrated research institute—ensuring seamless care from early diagnostics to full rehabilitation.
+                    </p>
+
+                    <!-- Mission & Vision Boxes -->
+                    <div class="mission-vision-grid">
+                        <div class="mv-card">
+                            <div class="mv-icon"><i class="fa-solid fa-bullseye"></i></div>
+                            <div>
+                                <h4>Our Mission</h4>
+                                <p>Deliver evidence-based, personalized medicine with unwavering dignity and clinical precision.</p>
+                            </div>
+                        </div>
+                        <div class="mv-card">
+                            <div class="mv-icon"><i class="fa-solid fa-eye"></i></div>
+                            <div>
+                                <h4>Our Vision</h4>
+                                <p>To set the global benchmark for modern hospital care and medical innovation.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mini Metrics & Facilities -->
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>150+ Board-Certified Doctors</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>50,000+ Treated Patients</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>3T MRI & Robotic Surgery</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>VIP Private Recovery Suites</span>
+                        </div>
+                    </div>
+
+                    <a href="#doctors" class="btn btn-primary">Meet Our Leadership <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Medical Departments Section -->
+        <section class="departments section-padding bg-soft" id="departments">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <span class="section-subtitle">Centers of Excellence</span>
+                    <h2 class="section-title">Specialized Medical Departments</h2>
+                    <p class="section-desc">Comprehensive multidisciplinary care delivered by globally recognized specialists equipped with advanced medical technology.</p>
+                </div>
+
+                <div class="departments-grid">
+                    <!-- 1. Cardiology -->
+                    <article class="dept-card reveal">
+                        <div class="dept-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                        <h3>Cardiology</h3>
+                        <p>Advanced interventional cardiology, non-invasive heart imaging, electrophysiology, and preventive cardiovascular care.</p>
+                        <a href="#appointment" class="dept-link" data-dept="Cardiology">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                    </article>
+
+                    <!-- 2. Neurology -->
+                    <article class="dept-card reveal">
+                        <div class="dept-icon"><i class="fa-solid fa-brain"></i></div>
+                        <h3>Neurology</h3>
+                        <p>Comprehensive diagnosis and treatment for stroke, epilepsy, neurodegenerative disorders, and complex neurosurgery.</p>
+                        <a href="#appointment" class="dept-link" data-dept="Neurology">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                    </article>
+
+                    <!-- 3. Dentistry -->
+                    <article class="dept-card reveal">
+                        <div class="dept-icon"><i class="fa-solid fa-tooth"></i></div>
+                        <h3>Dentistry</h3>
+                        <p>Digital cosmetic dentistry, laser implantology, maxillofacial reconstruction, and pain-free restorative oral care.</p>
+                        <a href="#appointment" class="dept-link" data-dept="Dentistry">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                    </article>
+
+                    <!-- 4. Pediatrics -->
+                    <article class="dept-card reveal">
+                        <div class="dept-icon"><i class="fa-solid fa-baby"></i></div>
+                        <h3>Pediatrics</h3>
+                        <p>Gentle, family-centered healthcare for infants, children, and adolescents including neonatal intensive care.</p>
+                        <a href="#appointment" class="dept-link" data-dept="Pediatrics">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                    </article>
+
+                    <!-- 5. Orthopedics -->
+                    <article class="dept-card reveal">
+                        <div class="dept-icon"><i class="fa-solid fa-bone"></i></div>
+                        <h3>Orthopedics</h3>
+                        <p>Robotic joint replacement, sports medicine, spine surgery, and personalized musculoskeletal rehabilitation.</p>
+                        <a href="#appointment" class="dept-link" data-dept="Orthopedics">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                    </article>
+
+                    <!-- 6. Dermatology -->
+                    <article class="dept-card reveal">
+                        <div class="dept-icon"><i class="fa-solid fa-hand-sparkles"></i></div>
+                        <h3>Dermatology</h3>
+                        <p>Clinical skin oncology, laser dermatology, allergy immunology, and evidence-based aesthetic medicine.</p>
+                        <a href="#appointment" class="dept-link" data-dept="Dermatology">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                    </article>
+
+                    <!-- 7. Ophthalmology -->
+                    <article class="dept-card reveal">
+                        <div class="dept-icon"><i class="fa-solid fa-eye"></i></div>
+                        <h3>Ophthalmology</h3>
+                        <p>Femtosecond laser vision correction, micro-incision cataract surgery, and retinal microsurgery.</p>
+                        <a href="#appointment" class="dept-link" data-dept="Ophthalmology">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                    </article>
+
+                    <!-- 8. Gynecology -->
+                    <article class="dept-card reveal">
+                        <div class="dept-icon"><i class="fa-solid fa-person-pregnant"></i></div>
+                        <h3>Gynecology</h3>
+                        <p>Holistic women's wellness, high-risk obstetrics, fertility medicine, and minimally invasive gynecologic surgery.</p>
+                        <a href="#appointment" class="dept-link" data-dept="Gynecology">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                    </article>
+
+                    <!-- 9. Surgery -->
+                    <article class="dept-card reveal">
+                        <div class="dept-icon"><i class="fa-solid fa-scalpel"></i></div>
+                        <h3>Surgery</h3>
+                        <p>Next-generation laparoscopic and robotic-assisted general, oncological, and reconstructive surgical suites.</p>
+                        <a href="#appointment" class="dept-link" data-dept="Surgery">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                    </article>
+
+                    <!-- 10. Diagnostics -->
+                    <article class="dept-card reveal">
+                        <div class="dept-icon"><i class="fa-solid fa-microscope"></i></div>
+                        <h3>Diagnostics</h3>
+                        <p>Ultra-high-field 3T MRI, 256-slice low-dose CT, molecular pathology, and rapid genomic screening.</p>
+                        <a href="#appointment" class="dept-link" data-dept="Diagnostics">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Doctors Section -->
+        <section class="doctors section-padding" id="doctors">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <span class="section-subtitle">World-Class Specialists</span>
+                    <h2 class="section-title">Meet Our Distinguished Physicians</h2>
+                    <p class="section-desc">Internationally trained consultants and department chairs dedicated to clinical excellence and personalized patient outcomes.</p>
+                </div>
+
+                <div class="doctors-grid">
+                    <!-- Doctor 1 -->
+                    <article class="doctor-card reveal">
+                        <div class="doctor-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=700&q=85" alt="Dr. Alexander Vance - Chief of Cardiology" loading="lazy">
+                            <div class="doctor-rating"><i class="fa-solid fa-star"></i> 4.98</div>
+                        </div>
+                        <div class="doctor-info">
+                            <span class="doctor-spec">Cardiology</span>
+                            <h3>Dr. Alexander Vance, MD</h3>
+                            <p class="doctor-exp"><i class="fa-solid fa-briefcase-medical"></i> 18+ Years Experience • Harvard Fellow</p>
+                            <div class="doctor-actions">
+                                <button type="button" class="btn btn-outline btn-sm view-profile-btn"
+                                    data-name="Dr. Alexander Vance, MD"
+                                    data-spec="Chief of Interventional Cardiology"
+                                    data-exp="18+ Years Experience"
+                                    data-edu="MD, Johns Hopkins University | Fellowship, Harvard Medical School"
+                                    data-bio="Dr. Vance leads the Cardiovascular Institute at Aurelia, pioneering minimally invasive valve repair and preventive cardiac imaging.">
+                                    View Profile
+                                </button>
+                                <a href="#appointment" class="btn btn-primary btn-sm book-doc-btn" data-doctor="Dr. Alexander Vance" data-dept="Cardiology">
+                                    Book Appointment
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Doctor 2 -->
+                    <article class="doctor-card reveal">
+                        <div class="doctor-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=700&q=85" alt="Dr. Elena Rostova - Head of Neurology" loading="lazy">
+                            <div class="doctor-rating"><i class="fa-solid fa-star"></i> 4.99</div>
+                        </div>
+                        <div class="doctor-info">
+                            <span class="doctor-spec">Neurology</span>
+                            <h3>Dr. Elena Rostova, MD, PhD</h3>
+                            <p class="doctor-exp"><i class="fa-solid fa-briefcase-medical"></i> 16+ Years Experience • Zurich Trained</p>
+                            <div class="doctor-actions">
+                                <button type="button" class="btn btn-outline btn-sm view-profile-btn"
+                                    data-name="Dr. Elena Rostova, MD, PhD"
+                                    data-spec="Chair of Neurology & Neuro-Diagnostics"
+                                    data-exp="16+ Years Experience"
+                                    data-edu="MD/PhD, University of Zurich | Oxford Clinical Scholar"
+                                    data-bio="Internationally acclaimed for her research in cerebrovascular neuroprotection, migraine therapeutics, and precision neuroimaging.">
+                                    View Profile
+                                </button>
+                                <a href="#appointment" class="btn btn-primary btn-sm book-doc-btn" data-doctor="Dr. Elena Rostova" data-dept="Neurology">
+                                    Book Appointment
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Doctor 3 -->
+                    <article class="doctor-card reveal">
+                        <div class="doctor-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=700&q=85" alt="Dr. Marcus Sterling - Director of Orthopedic Surgery" loading="lazy">
+                            <div class="doctor-rating"><i class="fa-solid fa-star"></i> 4.96</div>
+                        </div>
+                        <div class="doctor-info">
+                            <span class="doctor-spec">Orthopedics</span>
+                            <h3>Dr. Marcus Sterling, FRCS</h3>
+                            <p class="doctor-exp"><i class="fa-solid fa-briefcase-medical"></i> 21+ Years Experience • London Fellow</p>
+                            <div class="doctor-actions">
+                                <button type="button" class="btn btn-outline btn-sm view-profile-btn"
+                                    data-name="Dr. Marcus Sterling, FRCS"
+                                    data-spec="Director of Robotic Orthopedics & Sports Medicine"
+                                    data-exp="21+ Years Experience"
+                                    data-edu="MBBS, Imperial College London | Royal College of Surgeons"
+                                    data-bio="Specialist in robotic-assisted knee and hip arthroplasty, treating elite athletes and international patients with rapid recovery protocols.">
+                                    View Profile
+                                </button>
+                                <a href="#appointment" class="btn btn-primary btn-sm book-doc-btn" data-doctor="Dr. Marcus Sterling" data-dept="Orthopedics">
+                                    Book Appointment
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Doctor 4 -->
+                    <article class="doctor-card reveal">
+                        <div class="doctor-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=700&q=85" alt="Dr. Sophia Chen - Lead Pediatrician" loading="lazy">
+                            <div class="doctor-rating"><i class="fa-solid fa-star"></i> 5.00</div>
+                        </div>
+                        <div class="doctor-info">
+                            <span class="doctor-spec">Pediatrics</span>
+                            <h3>Dr. Sophia Chen, MD</h3>
+                            <p class="doctor-exp"><i class="fa-solid fa-briefcase-medical"></i> 14+ Years Experience • Stanford Alumna</p>
+                            <div class="doctor-actions">
+                                <button type="button" class="btn btn-outline btn-sm view-profile-btn"
+                                    data-name="Dr. Sophia Chen, MD"
+                                    data-spec="Chief of Pediatrics & Adolescent Health"
+                                    data-exp="14+ Years Experience"
+                                    data-edu="MD, Stanford University School of Medicine"
+                                    data-bio="Dedicated to preventive pediatric care, childhood immunology, and creating warm, stress-free clinical visits for children and parents.">
+                                    View Profile
+                                </button>
+                                <a href="#appointment" class="btn btn-primary btn-sm book-doc-btn" data-doctor="Dr. Sophia Chen" data-dept="Pediatrics">
+                                    Book Appointment
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Medical Services Section -->
+        <section class="services section-padding bg-navy" id="services">
+            <div class="container">
+                <div class="section-header text-center light reveal">
+                    <span class="section-subtitle">Comprehensive Care Solutions</span>
+                    <h2 class="section-title">Signature Medical Services</h2>
+                    <p class="section-desc">Seamless healthcare pathways tailored around your schedule, from executive wellness screenings to round-the-clock emergency response.</p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card reveal">
+                        <div class="service-number">01</div>
+                        <div class="service-icon"><i class="fa-solid fa-stethoscope"></i></div>
+                        <h3>General Checkup</h3>
+                        <p>Executive full-body health screenings completed in a single morning with same-day physician consultation and wellness roadmap.</p>
+                        <a href="#appointment" class="service-cta">Schedule Checkup <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card reveal">
+                        <div class="service-number">02</div>
+                        <div class="service-icon"><i class="fa-solid fa-truck-medical"></i></div>
+                        <h3>Emergency Care</h3>
+                        <p>24/7 Level-1 trauma center staffed by board-certified emergency physicians, rapid cardiac response teams, and ICU air ambulance access.</p>
+                        <a href="#contact" class="service-cta">Emergency Info <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card reveal">
+                        <div class="service-number">03</div>
+                        <div class="service-icon"><i class="fa-solid fa-vial-virus"></i></div>
+                        <h3>Laboratory Tests</h3>
+                        <p>Automated ISO-accredited clinical pathology, biomarker profiling, hormone panels, and genetic screenings with digital results in hours.</p>
+                        <a href="#appointment" class="service-cta">Book Lab Visit <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="service-card reveal">
+                        <div class="service-number">04</div>
+                        <div class="service-icon"><i class="fa-solid fa-x-ray"></i></div>
+                        <h3>MRI & CT Scan</h3>
+                        <p>Wide-bore silent 3-Tesla MRI, ultra-low-radiation 256-slice CT, 4D ultrasound, and digital mammography interpreted by senior radiologists.</p>
+                        <a href="#appointment" class="service-cta">Request Imaging <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+
+                    <!-- Service 5 -->
+                    <div class="service-card reveal">
+                        <div class="service-number">05</div>
+                        <div class="service-icon"><i class="fa-solid fa-user-doctor"></i></div>
+                        <h3>Surgery</h3>
+                        <p>Hybrid laminar-flow operating suites equipped with Da Vinci robotic systems for minimal scarring, lower risk, and accelerated healing.</p>
+                        <a href="#appointment" class="service-cta">Surgical Consult <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+
+                    <!-- Service 6 -->
+                    <div class="service-card reveal">
+                        <div class="service-number">06</div>
+                        <div class="service-icon"><i class="fa-solid fa-video"></i></div>
+                        <h3>Online Consultation</h3>
+                        <p>Encrypted HD telemedicine appointments and international second opinions from the comfort of your home anywhere in the world.</p>
+                        <a href="#appointment" class="service-cta">Start Telehealth <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section class="why-us section-padding">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <span class="section-subtitle">The Aurelia Difference</span>
+                    <h2 class="section-title">Why Discerning Patients Choose Us</h2>
+                    <p class="section-desc">We unite clinical rigor with five-star hospitality to remove stress from every step of your healthcare experience.</p>
+                </div>
+
+                <div class="why-grid">
+                    <div class="why-card reveal">
+                        <div class="why-icon"><i class="fa-solid fa-user-tie"></i></div>
+                        <h3>Experienced Specialists</h3>
+                        <p>Our physicians hold fellowships from leading medical institutions across Europe and North America.</p>
+                    </div>
+
+                    <div class="why-card reveal">
+                        <div class="why-icon"><i class="fa-solid fa-microchip"></i></div>
+                        <h3>Modern Medical Equipment</h3>
+                        <p>Continuous investment in AI-assisted diagnostics, 3T MRI scanners, and robotic surgical platforms.</p>
+                    </div>
+
+                    <div class="why-card reveal">
+                        <div class="why-icon"><i class="fa-solid fa-clock-rotate-left"></i></div>
+                        <h3>24/7 Emergency Service</h3>
+                        <p>Zero-wait triage and immediate specialist mobilization day or night, 365 days a year.</p>
+                    </div>
+
+                    <div class="why-card reveal">
+                        <div class="why-icon"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+                        <h3>Transparent & Fair Pricing</h3>
+                        <p>Clear upfront treatment packages and direct billing with over 80 international insurance providers.</p>
+                    </div>
+
+                    <div class="why-card reveal">
+                        <div class="why-icon"><i class="fa-solid fa-heart-circle-check"></i></div>
+                        <h3>Personalized Patient Care</h3>
+                        <p>Dedicated patient concierges and bespoke care plans designed around your unique medical profile.</p>
+                    </div>
+
+                    <div class="why-card reveal">
+                        <div class="why-icon"><i class="fa-solid fa-globe"></i></div>
+                        <h3>International Quality Standards</h3>
+                        <p>Strict adherence to Joint Commission International (JCI) safety protocols and infection control.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Animated Statistics Banner -->
+        <section class="stats-banner" id="stats-section">
+            <div class="container stats-grid">
+                <div class="stat-box reveal">
+                    <div class="stat-icon"><i class="fa-solid fa-award"></i></div>
+                    <h3 class="counter" data-target="25" data-suffix="+">0</h3>
+                    <p>Years of Experience</p>
+                </div>
+
+                <div class="stat-box reveal">
+                    <div class="stat-icon"><i class="fa-solid fa-user-doctor"></i></div>
+                    <h3 class="counter" data-target="150" data-suffix="+">0</h3>
+                    <p>Expert Doctors</p>
+                </div>
+
+                <div class="stat-box reveal">
+                    <div class="stat-icon"><i class="fa-solid fa-face-smile-beam"></i></div>
+                    <h3 class="counter" data-target="50" data-suffix="K+">0</h3>
+                    <p>Happy Patients</p>
+                </div>
+
+                <div class="stat-box reveal">
+                    <div class="stat-icon"><i class="fa-solid fa-hospital"></i></div>
+                    <h3 class="counter" data-target="20" data-suffix="+">0</h3>
+                    <p>Medical Departments</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Appointment Booking Section -->
+        <section class="appointment section-padding bg-soft" id="appointment">
+            <div class="container appointment-grid">
+                <div class="appointment-info reveal">
+                    <span class="section-subtitle">Priority Scheduling</span>
+                    <h2 class="section-title">Book Your Private Consultation</h2>
+                    <p class="appointment-desc">
+                        Schedule an in-person visit or virtual consultation with our specialists. Our medical concierge team confirms all appointments within 30 minutes.
+                    </p>
+
+                    <div class="appointment-steps">
+                        <div class="step-item">
+                            <span class="step-num">1</span>
+                            <div>
+                                <h4>Select Department & Doctor</h4>
+                                <p>Choose the specialty or preferred consultant matching your health needs.</p>
+                            </div>
+                        </div>
+                        <div class="step-item">
+                            <span class="step-num">2</span>
+                            <div>
+                                <h4>Choose Date & Time Slot</h4>
+                                <p>Pick a convenient morning, afternoon, or evening appointment window.</p>
+                            </div>
+                        </div>
+                        <div class="step-item">
+                            <span class="step-num">3</span>
+                            <div>
+                                <h4>Instant Concierge Confirmation</h4>
+                                <p>Receive SMS & email confirmation along with pre-visit preparation details.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="emergency-callout glass-panel">
+                        <i class="fa-solid fa-phone-volume"></i>
+                        <div>
+                            <span>Need Immediate Medical Assistance?</span>
+                            <strong>Call 24/7 Desk: +1 (800) 555-0199</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="appointment-form-card reveal">
+                    <h3>Appointment Request Form</h3>
+                    <form id="appointment-form" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="patient-name">Patient Full Name <span class="req">*</span></label>
+                                <input type="text" id="patient-name" name="patientName" placeholder="e.g., Jonathan Mercer" required>
+                                <small class="error-msg" id="error-patient-name"></small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="patient-phone">Phone Number <span class="req">*</span></label>
+                                <input type="tel" id="patient-phone" name="patientPhone" placeholder="e.g., +1 (555) 234-5678" required>
+                                <small class="error-msg" id="error-patient-phone"></small>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="patient-email">Email Address <span class="req">*</span></label>
+                                <input type="email" id="patient-email" name="patientEmail" placeholder="name@example.com" required>
+                                <small class="error-msg" id="error-patient-email"></small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="department-select">Department <span class="req">*</span></label>
+                                <select id="department-select" name="department" required>
+                                    <option value="">Select Department</option>
+                                    <option value="Cardiology">Cardiology</option>
+                                    <option value="Neurology">Neurology</option>
+                                    <option value="Dentistry">Dentistry</option>
+                                    <option value="Pediatrics">Pediatrics</option>
+                                    <option value="Orthopedics">Orthopedics</option>
+                                    <option value="Dermatology">Dermatology</option>
+                                    <option value="Ophthalmology">Ophthalmology</option>
+                                    <option value="Gynecology">Gynecology</option>
+                                    <option value="Surgery">Surgery</option>
+                                    <option value="Diagnostics">Diagnostics</option>
+                                </select>
+                                <small class="error-msg" id="error-department-select"></small>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="doctor-select">Preferred Doctor <span class="req">*</span></label>
+                                <select id="doctor-select" name="doctor" required>
+                                    <option value="">Select Doctor</option>
+                                    <option value="Dr. Alexander Vance">Dr. Alexander Vance (Cardiology)</option>
+                                    <option value="Dr. Elena Rostova">Dr. Elena Rostova (Neurology)</option>
+                                    <option value="Dr. Marcus Sterling">Dr. Marcus Sterling (Orthopedics)</option>
+                                    <option value="Dr. Sophia Chen">Dr. Sophia Chen (Pediatrics)</option>
+                                    <option value="First Available Specialist">First Available Senior Specialist</option>
+                                </select>
+                                <small class="error-msg" id="error-doctor-select"></small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="appointment-date">Appointment Date <span class="req">*</span></label>
+                                <input type="date" id="appointment-date" name="appointmentDate" required>
+                                <small class="error-msg" id="error-appointment-date"></small>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group full-width">
+                                <label for="appointment-time">Preferred Time <span class="req">*</span></label>
+                                <select id="appointment-time" name="appointmentTime" required>
+                                    <option value="">Select Time Slot</option>
+                                    <option value="09:00 AM">09:00 AM — Morning Session</option>
+                                    <option value="10:30 AM">10:30 AM — Morning Session</option>
+                                    <option value="01:00 PM">01:00 PM — Afternoon Session</option>
+                                    <option value="03:30 PM">03:30 PM — Afternoon Session</option>
+                                    <option value="05:30 PM">05:30 PM — Evening Priority</option>
+                                </select>
+                                <small class="error-msg" id="error-appointment-time"></small>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="appointment-message">Additional Notes or Symptoms (Optional)</label>
+                            <textarea id="appointment-message" name="message" rows="3" placeholder="Briefly describe your reason for visit or special requirements..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-lg w-100">
+                            Confirm Appointment <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Slider Section -->
+        <section class="testimonials section-padding" id="testimonials">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <span class="section-subtitle">Patient Stories</span>
+                    <h2 class="section-title">Trusted by Patients Worldwide</h2>
+                    <p class="section-desc">Real experiences from individuals and families who entrusted their health to Aurelia International Medical Center.</p>
+                </div>
+
+                <div class="testimonial-slider-wrapper reveal">
+                    <div class="testimonial-track" id="testimonial-track">
+                        <!-- Slide 1 -->
+                        <div class="testimonial-card">
+                            <div class="quote-icon"><i class="fa-solid fa-quote-right"></i></div>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="review-text">
+                                "From the moment I walked into Aurelia, it felt more like a serene sanctuary than a hospital. Dr. Vance explained every detail of my cardiac evaluation with extraordinary clarity and warmth."
+                            </p>
+                            <div class="patient-meta">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" alt="Henrik Lindqvist" loading="lazy">
+                                <div>
+                                    <h4>Henrik Lindqvist</h4>
+                                    <span>Cardiology Patient • Stockholm</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="testimonial-card">
+                            <div class="quote-icon"><i class="fa-solid fa-quote-right"></i></div>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="review-text">
+                                "Dr. Sterling performed my robotic knee reconstruction, and I was walking comfortably days ahead of schedule. The nursing staff and private recovery suite exceeded every expectation."
+                            </p>
+                            <div class="patient-meta">
+                                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80" alt="Claire Beaumont" loading="lazy">
+                                <div>
+                                    <h4>Claire Beaumont</h4>
+                                    <span>Orthopedic Surgery • Paris</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3 -->
+                        <div class="testimonial-card">
+                            <div class="quote-icon"><i class="fa-solid fa-quote-right"></i></div>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="review-text">
+                                "We bring both of our children to Dr. Sophia Chen. She combines deep pediatric expertise with genuine kindness, making every checkup effortless and reassuring for our whole family."
+                            </p>
+                            <div class="patient-meta">
+                                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80" alt="Amira Al-Mansoor" loading="lazy">
+                                <div>
+                                    <h4>Amira Al-Mansoor</h4>
+                                    <span>Pediatrics Parent • Dubai</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="slider-controls">
+                        <button type="button" class="slider-btn" id="prev-slide" aria-label="Previous Testimonial">
+                            <i class="fa-solid fa-chevron-left"></i>
+                        </button>
+                        <div class="slider-dots" id="slider-dots">
+                            <button type="button" class="dot active" data-index="0" aria-label="Slide 1"></button>
+                            <button type="button" class="dot" data-index="1" aria-label="Slide 2"></button>
+                            <button type="button" class="dot" data-index="2" aria-label="Slide 3"></button>
+                        </div>
+                        <button type="button" class="slider-btn" id="next-slide" aria-label="Next Testimonial">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Accordion Section -->
+        <section class="faq section-padding bg-soft" id="faq">
+            <div class="container faq-container">
+                <div class="section-header text-center reveal">
+                    <span class="section-subtitle">Patient Guide</span>
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                    <p class="section-desc">Everything you need to know about appointments, international insurance, diagnostics, and hospital amenities.</p>
+                </div>
+
+                <div class="accordion reveal" id="faq-accordion">
+                    <div class="accordion-item active">
+                        <button class="accordion-header" type="button" aria-expanded="true">
+                            <span>How do I schedule an appointment with a specialist?</span>
+                            <i class="fa-solid fa-plus"></i>
+                        </button>
+                        <div class="accordion-body">
+                            <p>You can book directly through our online Appointment Form above, call our 24/7 patient concierge at +1 (800) 555-0199, or request a telemedicine video consultation. Same-day urgent appointments are reserved daily in every department.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header" type="button" aria-expanded="false">
+                            <span>Which international health insurance plans do you accept?</span>
+                            <i class="fa-solid fa-plus"></i>
+                        </button>
+                        <div class="accordion-body">
+                            <p>Aurelia International Medical Center partners with over 80 major global insurers including Bupa Global, Cigna International, Allianz Care, Aetna International, and AXA. Our billing specialists handle direct pre-authorizations on your behalf.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header" type="button" aria-expanded="false">
+                            <span>How quickly will I receive my MRI, CT, or laboratory results?</span>
+                            <i class="fa-solid fa-plus"></i>
+                        </button>
+                        <div class="accordion-body">
+                            <p>Routine blood panels are processed within 2 to 4 hours. High-resolution 3T MRI and CT scans are reviewed by two senior radiologists and delivered digitally via our encrypted Patient Portal within 6 hours of completion.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header" type="button" aria-expanded="false">
+                            <span>Do you offer VIP assistance for international medical travelers?</span>
+                            <i class="fa-solid fa-plus"></i>
+                        </button>
+                        <div class="accordion-body">
+                            <p>Yes. Our International Patient Services team coordinates medical visa letters, private chauffeur airport transfers, multilingual interpreters (18 languages), luxury hotel accommodations for family members, and private inpatient suites.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header" type="button" aria-expanded="false">
+                            <span>What should I bring to my first consultation?</span>
+                            <i class="fa-solid fa-plus"></i>
+                        </button>
+                        <div class="accordion-body">
+                            <p>Please bring a valid passport or government ID, your insurance card, a list of current medications, and any prior imaging CDs or laboratory reports from the past 12 months.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section class="blog section-padding" id="blog">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <span class="section-subtitle">Medical Journal & Insights</span>
+                    <h2 class="section-title">Latest Health & Research Articles</h2>
+                    <p class="section-desc">Evidence-based wellness guidance and clinical breakthroughs authored by our department physicians.</p>
+                </div>
+
+                <div class="blog-grid">
+                    <!-- Article 1 -->
+                    <article class="blog-card reveal">
+                        <div class="blog-img">
+                            <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=700&q=85" alt="Preventive Cardiology Heart Health" loading="lazy">
+                            <span class="blog-cat">Cardiology</span>
+                        </div>
+                        <div class="blog-body">
+                            <div class="blog-meta">
+                                <span><i class="fa-regular fa-calendar"></i> November 28, 2026</span>
+                                <span><i class="fa-regular fa-clock"></i> 5 min read</span>
+                            </div>
+                            <h3>Early Biomarkers in Preventive Heart Health: What Every Adult Should Know</h3>
+                            <p>Discover how advanced lipid sub-fraction testing and low-dose coronary scoring detect cardiovascular risk years before symptoms appear.</p>
+                            <button type="button" class="blog-link read-article-btn"
+                                data-title="Early Biomarkers in Preventive Heart Health"
+                                data-cat="Cardiology • By Dr. Alexander Vance"
+                                data-content="Modern preventive cardiology moves far beyond standard cholesterol panels. At Aurelia Medical Center, we evaluate ApoB, Lipoprotein(a), high-sensitivity CRP, and coronary calcium scoring to build precision prevention plans tailored to your genetic and metabolic profile.">
+                                Read More <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- Article 2 -->
+                    <article class="blog-card reveal">
+                        <div class="blog-img">
+                            <img src="https://images.unsplash.com/photo-1530497610245-94d3c16cda28?auto=format&fit=crop&w=700&q=85" alt="3T MRI Neuroimaging Brain Health" loading="lazy">
+                            <span class="blog-cat">Neurology</span>
+                        </div>
+                        <div class="blog-body">
+                            <div class="blog-meta">
+                                <span><i class="fa-regular fa-calendar"></i> December 02, 2026</span>
+                                <span><i class="fa-regular fa-clock"></i> 4 min read</span>
+                            </div>
+                            <h3>Sleep Architecture & Cognitive Longevity: Protecting Your Brain</h3>
+                            <p>Neurological studies reveal how deep restorative sleep clears metabolic waste and preserves memory resilience across decades.</p>
+                            <button type="button" class="blog-link read-article-btn"
+                                data-title="Sleep Architecture & Cognitive Longevity"
+                                data-cat="Neurology • By Dr. Elena Rostova"
+                                data-content="During slow-wave deep sleep, the brain's glymphatic system activates to clear beta-amyloid and neurotoxic byproducts. Maintaining consistent circadian rhythms, optimizing bedroom temperature, and screening early for sleep apnea are among the highest-impact habits for lifelong brain health.">
+                                Read More <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- Article 3 -->
+                    <article class="blog-card reveal">
+                        <div class="blog-img">
+                            <img src="https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=700&q=85" alt="Robotic Minimally Invasive Surgery" loading="lazy">
+                            <span class="blog-cat">Surgical Innovation</span>
+                        </div>
+                        <div class="blog-body">
+                            <div class="blog-meta">
+                                <span><i class="fa-regular fa-calendar"></i> December 06, 2026</span>
+                                <span><i class="fa-regular fa-clock"></i> 6 min read</span>
+                            </div>
+                            <h3>How Robotic-Assisted Precision Reduces Surgical Recovery Time by 50%</h3>
+                            <p>Explore how 3D magnified visualization and micro-wristed surgical instruments transform orthopedic and general surgical outcomes.</p>
+                            <button type="button" class="blog-link read-article-btn"
+                                data-title="How Robotic-Assisted Precision Reduces Surgical Recovery Time"
+                                data-cat="Surgery • By Dr. Marcus Sterling"
+                                data-content="Robotic-assisted surgery combines the judgment of an experienced surgeon with sub-millimeter robotic stability. Smaller incisions mean dramatically less postoperative discomfort, minimal blood loss, and a faster return to active daily life.">
+                                Read More <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section-padding bg-soft" id="contact">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <span class="section-subtitle">Get In Touch</span>
+                    <h2 class="section-title">Contact & Hospital Location</h2>
+                    <p class="section-desc">Our multilingual patient relations team is available around the clock to assist with inquiries, records, and directions.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Details + Map -->
+                    <div class="contact-left reveal">
+                        <div class="contact-cards">
+                            <div class="contact-info-card">
+                                <div class="c-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <h4>Hospital Address</h4>
+                                    <p>750 Aurelia Medical Plaza, Rue du Rhône<br>1204 Geneva, Switzerland</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-info-card">
+                                <div class="c-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div>
+                                    <h4>Phone Numbers</h4>
+                                    <p>Main Desk: +1 (800) 555-0140<br>24/7 Emergency: +1 (800) 555-0199</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-info-card">
+                                <div class="c-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <h4>Email Inquiries</h4>
+                                    <p>concierge@aureliamedical.com<br>emergency@aureliamedical.com</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-info-card">
+                                <div class="c-icon"><i class="fa-solid fa-clock"></i></div>
+                                <div>
+                                    <h4>Working Hours</h4>
+                                    <p>Outpatient Clinics: Mon–Sat, 07:30 – 21:00<br>Emergency & Trauma: 24 Hours / 7 Days</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-socials">
+                            <span>Connect With Us:</span>
+                            <a href="#contact" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#contact" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#contact" aria-label="X Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="#contact" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        </div>
+
+                        <!-- Interactive Map Placeholder -->
+                        <div class="map-placeholder">
+                            <iframe
+                                title="Aurelia International Medical Center Location Map"
+                                src="https://www.openstreetmap.org/export/embed.html?bbox=6.1400%2C46.2000%2C6.1550%2C46.2080&layer=mapnik&marker=46.2044%2C6.1432"
+                                loading="lazy">
+                            </iframe>
+                            <div class="map-badge">
+                                <i class="fa-solid fa-hospital"></i> Aurelia Medical Campus • Valet Parking Available
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Direct Inquiry Form -->
+                    <div class="contact-form-box reveal">
+                        <h3>Send Us a Direct Message</h3>
+                        <p>Have a question about medical procedures, international billing, or medical records? Write to us below.</p>
+                        <form id="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="contact-name">Your Full Name <span class="req">*</span></label>
+                                <input type="text" id="contact-name" placeholder="Enter your full name" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-email">Email Address <span class="req">*</span></label>
+                                <input type="email" id="contact-email" placeholder="Enter your email address" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-subject">Subject <span class="req">*</span></label>
+                                <input type="text" id="contact-subject" placeholder="e.g., International Patient Inquiry" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-message">Message <span class="req">*</span></label>
+                                <textarea id="contact-message" rows="5" placeholder="How can our medical concierge team help you?" required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-lg w-100">
+                                Send Message <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#home" class="logo footer-logo">
+                    <div class="logo-icon">
+                        <i class="fa-solid fa-staff-snake"></i>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-title">AURELIA</span>
+                        <span class="logo-subtitle">MEDICAL CENTER</span>
+                    </div>
+                </a>
+                <p>
+                    Setting the international gold standard in compassionate, precision healthcare. JCI-accredited clinical excellence for patients and families worldwide.
+                </p>
+                <div class="footer-socials">
+                    <a href="#home" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#home" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#home" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#home" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Hospital</a></li>
+                    <li><a href="#doctors">Our Specialists</a></li>
+                    <li><a href="#services">Medical Services</a></li>
+                    <li><a href="#appointment">Book Appointment</a></li>
+                    <li><a href="#blog">Health Journal</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Departments</h4>
+                <ul>
+                    <li><a href="#departments">Cardiology</a></li>
+                    <li><a href="#departments">Neurology</a></li>
+                    <li><a href="#departments">Orthopedics</a></li>
+                    <li><a href="#departments">Pediatrics</a></li>
+                    <li><a href="#departments">Gynecology</a></li>
+                    <li><a href="#departments">Diagnostics & MRI</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Contact Details</h4>
+                <ul>
+                    <li><i class="fa-solid fa-location-dot"></i> 750 Aurelia Medical Plaza, 1204 Geneva</li>
+                    <li><i class="fa-solid fa-phone"></i> +1 (800) 555-0140</li>
+                    <li><i class="fa-solid fa-truck-medical"></i> Emergency: +1 (800) 555-0199</li>
+                    <li><i class="fa-solid fa-envelope"></i> concierge@aureliamedical.com</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; 2026 Aurelia International Medical Center. All Rights Reserved.</p>
+                <div class="footer-legal">
+                    <a href="#home">Privacy Policy</a>
+                    <a href="#home">Terms of Care</a>
+                    <a href="#home">Patient Rights</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+    <!-- Reusable Modal for Doctor Profile & Blog Reading -->
+    <div class="modal-backdrop" id="info-modal" role="dialog" aria-modal="true" aria-hidden="true">
+        <div class="modal-card">
+            <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <span class="modal-tag" id="modal-tag">Specialist Profile</span>
+            <h3 id="modal-title">Doctor Name</h3>
+            <p class="modal-sub" id="modal-sub">Credentials</p>
+            <div class="modal-body" id="modal-body"></div>
+            <div class="modal-footer">
+                <a href="#appointment" class="btn btn-primary" id="modal-cta">Book Consultation</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
